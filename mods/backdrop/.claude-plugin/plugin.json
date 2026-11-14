@@ -1,0 +1,6 @@
+{
+  "name": "backdrop",
+  "version": "0.1.0",
+  "description": "Puts a night-sky backdrop behind the conversation in the Claude Desktop/mobile app; /plain removes it",
+  "author": { "name": "Gav" }
+}

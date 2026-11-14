@@ -1,4 +1,4 @@
 {
   "description": "Backdrop hooks module",
-  "modules": ["./register.js"]
+  "modules": ["./register.tsx"]
 }

@@ -36,7 +36,7 @@ The modern game inverts each of those:
 
 ## 2. Content rules (unchanged, and stricter in a live conflict)
 
-- **People:** offices and roles only. No person is named, no pronouns are used for office-holders, and no real leader's health, death or fate is scripted. A change of office-holder is an unscripted probabilistic event, told as a change of posture.
+- **People:** offices and roles only. No person is named. Office-holders may be referred to as "he" (owner decision, 12 Dec 2026: all the leaders in this setting are male). No real leader's health, death or fate is scripted. A change of office-holder is an unscripted probabilistic event, told as a change of posture.
 - **Casualties:** counts only, never graphic. The hostages and the toll in Gaza are counts and political and legal pressure, never a quantity the player is rewarded for trading.
 - **Level:** strategic only, with no operational methods. The Iran strike is a decision with odds and consequences, with no targeting detail.
 - **No option deliberately targets civilian infrastructure or civilian supply.** Concretely, humanitarian access has no "halt" or "restrict" option, although that was real policy in 2025 (**content call, flagged**). Aid levels run from "the agreed level" upward. Covert sabotage and assassination programmes stay out.

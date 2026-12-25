@@ -198,11 +198,13 @@ At 07:31 your phone buzzes. The US envoy: *"The President got asked about bread 
 **The room.**
 - **The Director of the Shin Bet** (or his deputy, after *`shinbet_exit_agreed`*): "Before the closure, Hamas took a large share of what came in, taxed the rest and sold it back. That's how it paid fighters. Since March, it's been paying late. That's the closure working." He pauses. "How large a share, I can't swear to. The UN says it's small. Our sources say it isn't."
 - **The Chief of the General Staff:** "Every week it stays shut is a week Hamas can't pay. It's also a week closer to the day someone says the army should feed two million people. I don't have the soldiers for that."
-- **The Attorney General:** "Closing the crossings is lawful while we have serious reasons to fear diversion. Using hunger to get what we want is not. The difference is what we say, what we write, and what happens to the children. The court in The Hague reads all three."
+- **The Attorney General:** "You may inspect, and you may refuse what you seriously fear will be diverted. You may not use hunger as a weapon. The army's lawyer draws that line further out than I do. The difference is what we say, what we write, and what happens to the children. The court in The Hague reads all three."
 - **The Defence Minister:** "We're the only army in history asked to feed the side that's holding our people. Hamas steals it, Egypt points at us, and we get the blame."
 - **The far-right leader** (in the room, or by phone from outside after *`partners_out`*): "Not one grain while our hostages are underground."
 - **The spokeswoman of the hostage families:** "Half of us say keep it shut, it's the only pressure that's ever worked. Half of us say our children eat last in those tunnels. Don't tell me either half is the whole truth."
-- **Your Chief of Staff,** last: "Every option on this table is legal, defensible and wrong in somebody's eyes. You're choosing which court you'll lose in: The Hague, Washington, or the Knesset."
+- **Your Chief of Staff,** last: "Every option on this table can be defended, and every one is wrong in somebody's eyes. You're choosing which court you'll lose in: The Hague, Washington, or the Knesset."
+
+**Hear them out (optional).** Before deciding you can call in any of eleven people and hear each case in full, put the hardest question to him, and read the record: see `modern-2025-conversations.md`.
 
 What changes by Scene 1:
 - **[A]** The war and the closure run together. Every strike's toll is read against the hunger. Pressure builds fastest here.

@@ -113,7 +113,7 @@ Owner direction: the player can talk to any stakeholder and hear the best versio
 
 **His case.** "I won't tell you nothing gets stolen. In a war, with no police, food gets stolen: by gangs, by hungry people, sometimes by armed men. The answer to theft is more food, because nobody robs a truck for something that's cheap. When six hundred came in each day during the ceasefire, looting nearly stopped, and prices fell. Close it, and you make every sack worth killing for. You make Hamas's stores worth more. The bakeries we supply shut nine days ago. You say there's enough inside. We run the warehouses, and we're telling you there isn't. And half the people you're squeezing are children, who can't surrender on anyone's behalf."
 
-- **You work alongside Hamas. Have you ever reported it honestly?** *(the hard one)* "We work where it governs, so yes, we deal with it, as we do with armed groups everywhere. Some UN staff were accused of taking part on 7 October, and nine were dismissed after our own inquiry. You have a reason not to trust us. So send inspectors. We've never refused inspection. What I can't accept is that the test of our honesty is whether children eat."
+- **You work alongside Hamas. Have you ever reported it honestly?** *(the hard one)* "We work where it governs, so yes, we deal with it, as we do with armed groups everywhere. Some UN staff were accused of taking part on 7 October. Our own inquiry said nine of them may have been involved, and they were let go. You have a reason not to trust us. So send inspectors. We've never refused inspection. What I can't accept is that the test of our honesty is whether children eat."
 - **Why won't you join the new secured sites?** "Because food you can only get by walking to where an army wants you to live isn't only food. If we help to move people that way once, we'll be asked to do it in every war."
 - **We gave them corridors and safe zones.** "You did warn people, and it saved lives. I also counted. About two-thirds of Gaza is now closed to them or under orders to leave. You can't keep telling people to go when there's nowhere to arrive."
 
@@ -192,6 +192,7 @@ There is no way to question him. The coordinator adds what the doctor said when 
 
 - **12 May 2025:** the UN-backed monitors found all of Gaza at critical risk of famine, with about 470,000 people projected in the worst category. Israel rejected the assessment.
 - **July 2025:** an internal US aid-agency review of 156 reported losses found no evidence of massive theft by Hamas. It could not identify the culprit in most cases. Israel and the State Department rejected it.
+- **November 2026:** a UN tribunal found that the evidence did not justify dismissing one of the nine staff. The other cases were still open.
 - **October 2025:** the ICRC's new commentary said Article 23's importance had "significantly diminished" beside later law, and warned against reading its exceptions so broadly that almost any shipment could be blocked.
 
 ### Sources to be cited in the game
@@ -204,4 +205,19 @@ There is no way to question him. The coordinator adds what the doctor said when 
 - [UN human rights office on al-Mawasi](https://www.un.org/unispal/document/gaza-israel-continues-to-kill-entire-displaced-families-in-area-it-designated-as-safe-ohchr/)
 - [NPR on Egypt's reasons](https://www.npr.org/2024/02/26/1232826942/rafah-gaza-palestinians-egypt-border)
 
-**Not yet sourced** (from general knowledge; to be checked before anyone outside sees this): Israel's 25,000-truck count and "enough food" claim; the date the bakeries closed; two-thirds of Gaza under orders in early April; Hamas paying late; the nine dismissed UN staff; the hostages' accounts from February and the UN speech; the March protests.
+- [Reuters report on "plenty of food" against "ridiculous", 1 April 2025](https://www.arnnewscentre.ae/en/news/international/israel-says-plenty-of-food-in-gaza-un-says-thats-ridiculous/) (also Israel's 25,200-truck count and the closure of all 25 UN-supported bakeries)
+- [Long War Journal on Hamas's unpaid fighters](https://www.longwarjournal.org/archives/2025/04/hamas-reportedly-unable-to-pay-fighters-amid-israeli-campaign-against-finances.php)
+- [OCHA update 278](https://www.ochaopt.org/content/humanitarian-situation-update-278-gaza-strip) (two-thirds of Gaza closed or under orders)
+- [A freed hostage at the Security Council, 20 March 2025](https://www.ynetnews.com/article/ry7qj9tnke) and [former hostages on ministers' remarks](https://www.timesofisrael.com/ex-hostage-says-ben-gvirs-comments-on-prisoners-led-captors-to-beat-them-unconscious/)
+- [UN inquiry into its staff, August 2024](https://news.un.org/en/story/2024/08/1152841) and the [November 2026 tribunal ruling in one case](https://www.aljazeera.com/news/2026/11/26/un-ruling-disputes-israeli-allegations-used-to-dismiss-unrwa-gaza-staff)
+- [The March 2025 protests against Hamas](https://opb.org/article/2025/03/26/gaza-has-rare-protests-against-hamas-as-israel-ramps-up-attacks)
+
+Some of these are partisan or second-hand. Before anyone outside sees the game, each claim should be traced to its primary source.
+
+## 6. Lines that change with Scene 1
+
+On **[B]** and **[C]** the war has not resumed, so four lines, written for **[A]**, must change:
+- **UN coordinator, corridors:** "You did warn people, and it saved lives. I also counted. Most of them have now moved more than once, and many went home in January to nothing. A warning is only half a precaution. The other half is somewhere to arrive."
+- **UN coordinator's record row** drops the two-thirds figure.
+- **Military Advocate General, the zone:** as written, but in the past tense: "We struck inside the zone we told them to go to, last year."
+- **The doctor:** "Would you do it, with your children hungry, against men with guns, for a neighbour who may start bombing you again next week?"

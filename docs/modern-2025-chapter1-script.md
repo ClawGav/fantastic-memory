@@ -1,13 +1,14 @@
 # *Conflict: 2025* — Chapter 1 script: "The Quiet Breaks" (March–May 2025)
 
-Status: text script for owner review · 25 Dec 2026
+Status: text script for owner review · 25 Dec 2026 · crossings thread added 25 Dec 2026 (owner decision)
 Tone references (owner): *Suzerain* (people in the room), *Fauda* (the field, the cost), *The West Wing* (staff, speed, politics as people), *Shadow President* (the crisis desk, wires, the map).
 
 Content rules apply throughout:
 - offices and roles, never names; office-holders may be "he";
 - casualties as counts, never graphic;
 - strategic decisions only, never methods;
-- no option that targets civilian infrastructure or civilian supply.
+- no option that targets civilian infrastructure (power, water, hospitals);
+- the closure of the crossings **is** a choice (owner decision, 25 Dec 2026). It is a dilemma, never a punishment: its military value runs only through what Hamas takes and sells, and the cost to civilians is told as UN classifications, counts and legal pressure, never shown and never rewarded.
 
 History diverges from the moment the player decides. Real 2025 events appear only where the player's choices allow them.
 
@@ -48,6 +49,7 @@ All are offices or roles; none is named.
 | **The Saudi go-between** | Unhurried, courteous, precise. Never says no. | A "credible pathway" for the Palestinians, in writing. |
 | **The spokeswoman of the hostage families** | Has been at your door every week for 17 months. | Everyone home. Now. |
 | **The leader of the opposition** | Offers a safety net he hopes you'll never use. | Your job. |
+| **The Attorney General** | At war with half the cabinet, who are trying to fire him. Precise, unafraid, and right more often than they like. | That whatever you do, you can defend it in a courtroom. |
 
 ---
 
@@ -58,6 +60,7 @@ All are offices or roles; none is named.
 > **02:04** — Doha: mediators report "no progress" on phase two for the eleventh day.
 > **02:06** — Gaza: no exchange today. 59 hostages are still held; Israel believes 24 are alive.
 > **02:09** — Washington: the envoy is "still optimistic".
+> **02:11** — Kerem Shalom: the crossings into Gaza stay closed, day 16. No food, fuel or medicine has entered since 2 March.
 
 **The room.** The Director of the Shin Bet briefs first, flat-voiced. Hamas has used six weeks of quiet to rebuild: new fighters, rockets moved back into the north of the Strip, the release ceremonies staged as victory parades. "Every week we wait, it costs us later."
 
@@ -100,7 +103,7 @@ Flags: *`war_resumed`*, *`six_back`*, *`families_furious`*.
 **[B] — "The Letter"**
 > **08:00** — The far-right partners resign their posts. The coalition falls to 55 seats.
 > **08:40** — The opposition leader calls: he'll back "a real hostage deal" for 90 days. Not the budget. Not anything else.
-> **10:15** — Hamas welcomes "the extension" and asks for more aid trucks.
+> **10:15** — Hamas welcomes "the extension" and demands that the crossings reopen "as the agreement requires".
 > **14:00** — The envoy: *"Smart. Now get me phase two."*
 
 Your Chief of Staff: "Congratulations. You're running a minority government with a 90-day lease from the man who wants your job."
@@ -179,6 +182,48 @@ What you can see:
 
 ---
 
+## Scene 3½ — "The Crossings"
+*9 April 2025, 07:30. Your office, Jerusalem. Day 38 of the closure.*
+
+The closure was decided on 2 March, before this chapter begins: no food, fuel or medicine into Gaza until Hamas agrees to release more hostages. Until now it has been a policy. This morning it becomes a decision.
+
+**Cold open (the wires):**
+> **07:02** — Geneva: the UN says nothing has entered Gaza for 38 days, "the longest closure of the war". Food prices in Gaza City have risen tenfold.
+> **07:10** — Brussels: three European governments ask for the trade agreement with Israel to be "reviewed".
+> **07:18** — Cairo: Egypt says hundreds of trucks are waiting at Al-Arish, "ready within the hour".
+> **07:25** — Gaza: Hamas pays its police half a month's salary, late. Its first missed payday of the war.
+
+At 07:31 your phone buzzes. The US envoy: *"The President got asked about bread yesterday. He doesn't like being asked about bread."*
+
+**The room.**
+- **The Director of the Shin Bet** (or his deputy, after *`shinbet_exit_agreed`*): "Before the closure, Hamas took a large share of what came in, taxed the rest and sold it back. That's how it paid fighters. Since March, it's been paying late. That's the closure working." He pauses. "How large a share, I can't swear to. The UN says it's small. Our sources say it isn't."
+- **The Chief of the General Staff:** "Every week it stays shut is a week Hamas can't pay. It's also a week closer to the day someone says the army should feed two million people. I don't have the soldiers for that."
+- **The Attorney General:** "Closing the crossings is lawful while we have serious reasons to fear diversion. Using hunger to get what we want is not. The difference is what we say, what we write, and what happens to the children. The court in The Hague reads all three."
+- **The Defence Minister:** "We're the only army in history asked to feed the side that's holding our people. Hamas steals it, Egypt points at us, and we get the blame."
+- **The far-right leader** (in the room, or by phone from outside after *`partners_out`*): "Not one grain while our hostages are underground."
+- **The spokeswoman of the hostage families:** "Half of us say keep it shut, it's the only pressure that's ever worked. Half of us say our children eat last in those tunnels. Don't tell me either half is the whole truth."
+- **Your Chief of Staff,** last: "Every option on this table is legal, defensible and wrong in somebody's eyes. You're choosing which court you'll lose in: The Hague, Washington, or the Knesset."
+
+What changes by Scene 1:
+- **[A]** The war and the closure run together. Every strike's toll is read against the hunger. Pressure builds fastest here.
+- **[B]** Hamas says the closure breaks the ceasefire. Egypt and Qatar agree. The opposition's safety net covers a hostage deal, not this.
+- **[C]** The mediators want the crossings in the first phase of your counter-offer. Hamas wants them before it answers.
+
+### Decision 3½ — The crossings (once; the thread then comes back only with a new fact)
+
+- **Keep them closed until Hamas releases hostages.** The most pressure, and the fastest clock. Hamas's money dries up. So does everything else in Gaza. The UN warnings, the European pressure and the legal exposure all arrive sooner. Washington's patience runs shorter. The far-right is content. (*`closure_held`*)
+- **Open them for medicine and children's food only, every truck inspected.** This is the law's own minimum. You keep most of the pressure on Hamas, and some of the legal cover. The UN calls it a tenth of what's needed. The far-right calls it surrender in instalments, and stays. (*`crossings_narrow`*)
+- **Keep them closed, and build a new way in: distribution sites the army secures, run by contractors, bypassing both Hamas and the UN.** Washington likes it. The UN refuses to take part. The Chief of the General Staff warns that it puts soldiers next to hungry crowds. It takes about six weeks, and until then the closure stands, with all its costs. (*`new_system`*)
+- **Reopen at the ceasefire level, and spend it.** **[A]** as a gesture to Washington; **[B]** to save the extension; **[C]** as the first phase of your counter-offer. Hamas's markets and paydays come back. Washington and Europe ease off. If the far-right is still inside, its leader starts a 72-hour clock, a new one about a new thing. (*`crossings_reopened`*)
+
+**Consequences** are told as events. What the closure really costs Hamas depends on a hidden fact: how much of the aid it was taking. The game never tells you. The Shin Bet's and the UN's readings will keep disagreeing, and you'll learn the truth only from what Hamas does next.
+- *`closure_held`*: a second missed payday, or none at all, depending on that hidden fact. A UN agency announces it will run out of stocks "within weeks". This leads to **"The Warehouses Are Empty"**.
+- *`crossings_narrow`*: the first inspected convoy goes in at 14:00. A week later the Shin Bet reports formula and medicine found in a Hamas depot. Whether the report is solid is the hidden fact again. This leads to **"The Warehouses Are Empty"**.
+- *`new_system`*: a foundation is registered abroad. The UN calls the plan "a fig leaf". The first site is promised for late May. This leads to **"The Warehouses Are Empty"**.
+- *`crossings_reopened`*: 400 trucks cross on the first day. Hamas pays its police in full within the week. The thread is settled for this chapter. Its consequences arrive in Scenes 7 and 8.
+
+---
+
 ## Scene 4 — "The House in Deir al-Balah"
 *Mid-April 2025. The Shin Bet operations centre, then your study at midnight.*
 
@@ -210,6 +255,41 @@ What changes by Scene 1:
 - **[if passed via Washington]** The envoy for hostages uses it in his own channel with Hamas. Something comes of it in Scene 7.
 
 *Never asked again.* Future intelligence on hostages is **a new source, a new place and a new set of odds**, and the scene that brings it opens with what happened in Deir al-Balah.
+
+---
+
+## Scene 4½ — "The Warehouses Are Empty" (if the crossings were not reopened)
+*25 April 2025, 18:00. Your office.*
+
+**It opens by naming what you did.**
+- *`closure_held`*: "You kept the crossings shut on 9 April. Today the World Food Programme said its last stocks in Gaza are gone."
+- *`crossings_narrow`*: "You opened the crossings for medicine and children's food on 9 April. The Shin Bet says some of it was found in a Hamas depot. The UN says the channel covers a tenth of the need."
+- *`new_system`*: "You chose to build a new system on 9 April. The sites won't be ready for four weeks. Today the World Food Programme said its last stocks are gone."
+
+**The new fact:** the community kitchens are closing. The UN's food-security monitors announce a famine assessment for mid-May. In The Hague, the court opens hearings on aid to Gaza on 28 April.
+
+The Attorney General: "From today the question isn't only whether it's lawful. It's whether we can show we tried."
+
+The envoy, by text: *"Give me something to stand next to. Not a speech. A thing."*
+
+### Decision 4½ — What you do with the closure now (once; a new question, not "open or shut?")
+
+*After `closure_held`:*
+- **Name the price in public: the crossings open the day every living hostage is released.** The burden moves onto Hamas in the eyes of anyone who's listening. The Hague reads it as hunger used to get what you want. (*`closure_priced`*)
+- **Accept a European offer: an inspection mission at the crossings, with your veto over every truck.** The legal and European pressure eases. Some of what goes in will still reach Hamas. (*`inspection_mission`*)
+- **Hold, and say nothing.** It keeps the leverage, and the silence becomes the story. (*`closure_silent`*)
+
+*After `crossings_narrow`:*
+- **Publish the depot evidence and suspend the channel for a week.** Your case gets made in public, and the hunger rises in that week. If the evidence is weak, the UN will say so. (*`evidence_published`*)
+- **Move the channel to a third country's inspectors.** Cyprus and Egypt both offer. The diversion problem passes to someone else, and so does control. (*`channel_handed`*)
+- **Keep the channel as it is, and let the report speak for itself.** (*`channel_kept`*)
+
+*After `new_system`:*
+- **Let UN trucks in under your inspection until the sites open, as a bridge.** The far-right calls it a betrayal of your own plan. The UN takes the trucks but not the plan. (*`bridge_opened`*)
+- **Hold until the sites open.** Four more weeks of closure, and every one of them is in the famine assessment. (*`hold_for_sites`*)
+- **Open one site early, half-ready, with Washington's people beside yours.** It's the fastest way to show the plan works, or the fastest way to show it doesn't. (*`site_early`*)
+
+**Consequences** run to the end of the chapter. The famine assessment arrives on 12 May, in Scene 7, and what it says depends on the closure's level since March. The European review, the Hague hearings and the Hamas paydays each move on their own wires.
 
 ---
 
@@ -282,11 +362,15 @@ This is the chapter climax. Three things land in four days.
 - **[if Scene 4 was passed through Washington]** The envoy thanks you, privately. Your information helped. Hamas offers "more, for more".
 - **[A]** Hamas uses the release to tell Washington that *Israel* is the obstacle.
 
+**12 May** — The UN's food-security monitors publish their assessment. It depends on the crossings since March: from "critical risk of famine", if they stayed shut, to "acute food insecurity, improving", if they reopened in April. It is a classification and a count, never a picture.
+- **[if the crossings are still shut]** In Riyadh the next day, asked about Gaza, the President says: "A lot of people are starving. We're going to get that taken care of." He doesn't say it to you first.
+- **[if `new_system` and the sites have opened]** The sites are on every channel. Whether the pictures are of order or of crowds depends on how much was rushed.
+
 **13 May** — The President lands in Riyadh. He lifts sanctions on the new government in Syria. He signs investment deals, and calls the region "the future". **He is not coming to Israel.**
 
 **15 May, 23:30** — The Saudi go-between calls on a secure line. Courteous, unhurried, precise:
 
-> "His Royal Highness admires your courage. Normalisation remains our wish. But it cannot happen while Gaza burns, and it cannot happen without a pathway, a credible one, in writing, for the Palestinians. Washington agrees with us. We would like to hear your view before the President leaves."
+> "His Royal Highness admires your courage. Normalisation remains our wish. But it cannot happen while Gaza burns, or while it goes hungry, and it cannot happen without a pathway, a credible one, in writing, for the Palestinians. Washington agrees with us. We would like to hear your view before the President leaves."
 
 Around the table at midnight:
 - **The far-right leader:** "If you say the word 'pathway', I'm gone. Not in 72 hours. Tonight."
@@ -340,6 +424,7 @@ Then the **state of play**: the eight gauges, the hostages still held, the threa
 | **Iran** | Scene 3 | Runs on its own clock (talks rounds on the wires). It returns to you only when a round fails, Iran crosses a line, or your strike option is ready. |
 | **Syria** | Scene 5b (if dealt) | Returns only through Damascus's own moves. |
 | **Houthis** | Scene 6 | A background front. It returns only on a new place or a mass-casualty count. |
+| **The crossings** | Already open when the chapter begins (closed since 2 March); decided in Scene 3½ | Decided once. If you reopened, it's settled: Hamas's paydays and Washington's thanks arrive as consequences. Otherwise it returns once, with a *new* fact (the warehouses empty, the depot evidence, the sites not ready), and a *new* question about what you do with the closure, never "open or shut?" again. The 12 May famine assessment, the Hague hearings and the European review are consequences, not decisions. It reopens in Chapter 2 only with a new fact: the sites open, a hostage deal, or a court order. |
 | **Saudi track** | Scene 7 | It sets the course of Chapter 2. It never re-asks "pathway?": it returns as the *consequence* of the answer you gave. |
 
 ## What this chapter tests (for the owner's read)
@@ -347,5 +432,6 @@ Then the **state of play**: the eight gauges, the hostages still held, the threa
 1. Does it feel like a night in that room: people, pressure, the phone, the clock?
 2. Does every decision feel heavy, and are the consequences things that *happen*, not numbers?
 3. Is it clear that no question repeats, and that each thread comes back changed?
-4. Is the length right (about 15 minutes, 7 decisions, plus 2 decisions in Scene 2)?
+4. Is the length right (about 18 minutes, 8–10 decisions, plus 2 decisions in Scene 2)?
+6. The crossings: does the dilemma land as a dilemma? Every option should feel defensible, and none should feel clean.
 5. Tone: *Fauda* in Scene 4, *West Wing* in Scene 2, *Shadow President* in Scene 6, *Suzerain* in Scene 7. Do they sit together?

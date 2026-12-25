@@ -122,10 +122,10 @@ Owner direction: the player can talk to any stakeholder and hear the best versio
 
 ### The head of Egyptian intelligence — "We've seen this film"
 
-**His case.** "Your ministers ask why Egypt won't open its gate to women and children. I'll tell you what I'd be opening. In 1948 people left for a few weeks, with their keys. Their grandchildren are in Gaza now. Your own partners say on the radio that they want Gaza emptied. The American President has said it too. So when you ask for 'temporary', who signs for the return? Then there's Sinai: we fought a jihadist insurgency there for ten years and buried our soldiers. Put a million people there, some of them Hamas, and the first rocket at you comes from Egypt. Then you answer it, and the peace we've both kept since 1979 is over. I'm not guarding a gate. I'm guarding that."
+**His case.** "Your ministers ask why Egypt won't open its gate to women and children. I'll tell you what I'd be opening. In 1948 people left for a few weeks, with their keys. Their grandchildren are in Gaza now. Men you made ministers say on the radio that they want Gaza emptied. The American President has said it too. So when you ask for 'temporary', who signs for the return? Then there's Sinai: we fought a jihadist insurgency there for ten years and buried our soldiers. Put a million people there, some of them Hamas, and the first rocket at you comes from Egypt. Then you answer it, and the peace we've both kept since 1979 is over. I'm not guarding a gate. I'm guarding that."
 
 - **So you'd rather they stayed under fire?** *(the hard one)* "It's a terrible answer, and I give it knowing that. Over a hundred thousand did come in, before you took the crossing last May. We took thousands of the wounded. We could do more for the sick, and take families in for a time. We're afraid of what it would start, and people pay for our fear."
-- **What if I guaranteed their return in writing?** "Then I'd want Washington's signature, and a date, and your partner's silence. Can you deliver the third?"
+- **What if I guaranteed their return in writing?** "Then I'd want Washington's signature, and a date, and the far right's silence. Can you deliver the third?"
 - **Hamas's weapons came through your border.** "Some did. We destroyed many tunnels, and we missed some, and some of our people were paid not to look. You let the suitcases of cash in yourselves. We both thought we were buying quiet."
 
 **What he concedes.** "It suits us that the world looks at your gate and not at ours."
@@ -135,7 +135,7 @@ Owner direction: the player can talk to any stakeholder and hear the best versio
 
 **His reading.** "You want to know why they don't fold. We'd fold, so we assume they will. Look at it from their side. They have one asset, the hostages. The day they hand over the last one, they have nothing between them and us. So 'release them all and we'll open the gates' sounds to them like 'put down the shield and trust us'. Next, they don't count losses as we do. They tell themselves they're in a hundred-year war, and that staying alive is winning. And here's the ugly part: they've worked out that hunger in Gaza costs us more abroad than it costs them at home. They'd like it to end. They don't need it to end as badly as we do."
 
-- **Then is the closure useless?** "No. Late wages hurt them, and so do merchants who stop paying. Last week there were protests against Hamas in the north, real ones, and brave. Pressure can crack things. I'm telling you it probably won't crack this."
+- **Then is the closure useless?** "No. Late wages hurt them, and so do merchants who stop paying. At the end of last month there were protests against Hamas in the north, real ones, and brave. Pressure can crack things. I'm telling you it probably won't crack this."
 - **Do they care about their own people at all?** *(the hard one)* "Some do. They'd tell you the suffering is ours, not theirs, and that no freedom comes cheap. But the leadership chose this war without asking anyone in Gaza, and when an official was asked why there were tunnels and no shelters, he said civilians were the UN's business. I think that's your answer."
 - **What would move them?** "An offer they'd be ashamed to refuse in front of Cairo, Doha and their own street. Or somebody else ready to govern. That's the one they fear."
 
@@ -192,7 +192,7 @@ There is no way to question him. The coordinator adds what the doctor said when 
 
 - **12 May 2025:** the UN-backed monitors found all of Gaza at critical risk of famine, with about 470,000 people projected in the worst category. Israel rejected the assessment.
 - **July 2025:** an internal US aid-agency review of 156 reported losses found no evidence of massive theft by Hamas. It could not identify the culprit in most cases. Israel and the State Department rejected it.
-- **November 2026:** a UN tribunal found that the evidence did not justify dismissing one of the nine staff. The other cases were still open.
+- **November 2026:** a UN tribunal found that the evidence did not justify dismissing one of nine staff the UN had let go after its inquiry into the 7 October attack. The other cases were still open.
 - **October 2025:** the ICRC's new commentary said Article 23's importance had "significantly diminished" beside later law, and warned against reading its exceptions so broadly that almost any shipment could be blocked.
 
 ### Sources to be cited in the game

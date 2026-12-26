@@ -48,9 +48,19 @@ Owner direction (25 Dec 2026): the arguments were strong but clinical. Each pers
 3. ~~A voice from Gaza in Scene 1~~: a strawberry farmer in Beit Lahia, on the telephone, who thinks he's talking to a colonel.
 4. ~~Rooms and the moment before, for every scene to Scene 7~~.
 5. ~~Iran (3), the rescue (4) and Riyadh (7)~~: four meetings each, and a short sourced record.
-6. **Next:** the decisions that still have none: Thirty Days Later, the empty warehouses (4½), The Answer, the reservists, Sweida, the front you left, Yemen, the main effort.
+6. ~~Two meetings for every remaining decision~~ (26 Dec 2026). Every decision in Chapter 1 now has people to hear.
+7. ~~Fact check of the earlier scenes~~ (below).
 
 The register is adult. Nothing is written down for younger readers (owner, 26 Dec 2026).
+
+## 4b. Fact check, 26 Dec 2026
+
+Checked by web search; many sources are press or secondary, so this isn't a primary-source check.
+
+- **Corrected:** Gaza strawberries weren't sold in Israel after 2007 (a few lorries a winter went to Europe). Most of the 2005 greenhouses weren't stripped at once (one count: 800 of about 4,000). About one in ten signatories of the air force letter was on active reserve duty, not most. Some of the volunteers' accounts after 7 October were later shown to be untrue, and the battalion commander now says so.
+- **Confirmed:** Tripoli 1945; Yamit's rooftops, April 1982; the survivors' Talmud and its title page; the 400 deferments; thirty living hostages freed in early 2025 and eight rescued; 18 March 2025; the Mossad chief's opposition in 1981; the Stockholm talks of 2000; settler numbers; the Yemen missile, the Oman ceasefire and the Syrian strikes.
+- **Not confirmed:** Evin's ward 209 and the insect-free lettuces weren't in the search results (I believe both). "About 80,000" Haredi men is an estimate.
+- **Invented on purpose:** every life, every private conversation, and everything that follows from the player's choices.
 
 ## 5. Later: variables (not before Chapter 1 is right)
 

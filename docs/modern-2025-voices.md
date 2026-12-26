@@ -1,6 +1,6 @@
 # *Conflict: 2025* — Voices: people with a life behind them
 
-Status: design plus the first four meetings and the rooms of Scenes 1–3, built and playable · for owner review.
+Status: voice approved; Scenes 1, 1½, 2 and 3½ have their meetings, and every scene its room.
 Owner direction (25 Dec 2026): the arguments were strong but clinical. Each person should speak out of a life; every scene should have its room and its weight. Reference: *Suzerain*, which does it with little text.
 
 ## 1. What changes
@@ -41,10 +41,13 @@ Owner direction (25 Dec 2026): the arguments were strong but clinical. Each pers
 
 ## 4. Order of work
 
-1. Owner's reaction to the four meetings.
-2. Rewrite the eleven crossings conversations in this form, with the same arguments, the record and the law page unchanged.
-3. Meetings for the other decisions, each with someone from the other side of the argument. In Scene 1 that should include a voice from Gaza.
-4. Rooms and moments for Scenes 3½ to 8.
+1. ~~Four meetings and the rooms of Scenes 1–3~~ (approved by the owner, 25 Dec 2026).
+2. ~~The eleven crossings conversations rewritten in this form~~ (same arguments; record and law unchanged).
+3. ~~A voice from Gaza in Scene 1~~: a strawberry farmer in Beit Lahia, on the telephone, who thinks he's talking to a colonel.
+4. ~~Rooms and the moment before, for every scene to Scene 7~~.
+5. **Next:** meetings for the decisions that have none: Iran (3), the rescue (4), Thirty Days Later, the empty warehouses (4½), The Answer, the reservists, Sweida, the front you left, Yemen, Riyadh, the main effort.
+
+The register is adult. Nothing is written down for younger readers (owner, 26 Dec 2026).
 
 ## 5. Later: variables (not before Chapter 1 is right)
 

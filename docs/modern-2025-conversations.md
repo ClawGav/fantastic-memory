@@ -2,6 +2,7 @@
 
 Status: design plus the first full set (Scene 3½, "The Crossings") · text for owner review.
 Owner direction: the player can talk to any stakeholder and hear the best version of the argument, fully fleshed out, so that no decision ever looks obviously binary.
+**Superseded in form (26 Dec 2026):** the crossings conversations below keep their arguments, but the playable text is now written as meetings (see the voices document). The game's data file is the master copy. The fairness rules, the record and the law page still stand.
 
 ## 1. How it works
 

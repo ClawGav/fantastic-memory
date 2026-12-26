@@ -1,6 +1,6 @@
 # *Conflict: 2025* — Chapter 2 script: "Day Sixty-one" (June–August 2025)
 
-Status: text script for owner review · 26 Dec 2026 · nothing here is built yet
+Status: script agreed by the owner, 26 Dec 2026 · build under way
 Tone, content rules and the no-repetition rule are Chapter 1's. Meetings follow the voices document. Forces are busy, not spent.
 
 ## 1. What this chapter is about
@@ -385,6 +385,8 @@ This is the heart of the chapter. If you strike, you'll never know whether you h
 
 ## 6. Decisions for the owner
 
+**All four recommendations agreed by the owner, 26 December 2026.**
+
 1. **The Annex (Scene 4½).** Should targeting commanders and scientists be a choice?
    - *I recommend yes,* as offices and never names, with no method, and with two lawyers who disagree. It happened, and it's one of the hardest questions of the summer. Leaving it out would make the strike look cleaner than it was.
    - The line I'd still hold: **no political leader is ever on the sheet**, and the game never mentions killing one.
@@ -404,6 +406,9 @@ Checked by web search on 26 December 2026, mostly from press reports.
 - **Every person, conversation and private motive is invented.**
 
 ## 8. Build notes
+
+- **Built (part one, 1 to 16 June):** Scenes 1 (four versions), 2, 3 (with a campaign version), 4 and 4½, twenty meetings, interim front pages, and the carry-over from Chapter 1. The opening questions are three, not a fuller set.
+- **Changes from the script:** in Scene 1c, going to see her costs 1 political capital and ends in signing. In Scene 3, caretakers get a television debate and one question about war. The interim papers are dated 16 June and move to 9 August when the rest is written.
 
 - A small bridge turns a finished Chapter 1 into Chapter 2's starting state, so an existing Chapter 1 save keeps working. Chapter 1's structure is frozen until that's built.
 - The path test runs per starting situation, so it stays exhaustive.

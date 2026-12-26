@@ -7,6 +7,8 @@ Owner direction (25 Dec 2026): branching military options without tactical depth
 
 - **Political capital** starts at 5. Hard choices cost 1 to 3. A little comes back when something works: a budget passed, people brought home.
 - **Forces** are six wooden blocks. One always stays on each front (Gaza, the north, Iran). Three are his to commit, once, in Scene 1¾.
+- **Forces are busy, not spent** (owner, 26 Dec 2026). A block sent on an operation goes to *Out* and comes back: a warning strike in a few days, a night of strikes in about a week, the long Yemen campaign in two weeks. A block put on a front stays there until he moves it. There are always six.
+- **With nothing in hand he can borrow** for an operation from the fullest front, never its last block. That front goes thin and slips a little until the block is home.
 - **A choice he can't afford is shown and closed**, with its price, so that he sees what his earlier spending cost him.
 - **Every decision keeps at least one free choice.** Nobody is ever stuck.
 - Costs are shown before choosing. Effects are told in the scene, as before.
@@ -18,7 +20,7 @@ Owner direction (25 Dec 2026): branching military options without tactical depth
 | **1½ How** *(only if the war resumes)* | What kind of war: raids, one overwhelming night, or taking ground? | Sets the toll, the politics and the pace of everything after it. Two meetings: the air force commander and the head of special operations. |
 | **1¾ Six Blocks** | Where does the weight go: Gaza, the north, Iran, or kept in hand? | Asked once. |
 | **5½ The Front You Left** | The thin front moves. Hold, shift a block, answer from the air, or call in favours? | A new fact and a new question. Which front it is follows from 1¾. |
-| **6 Terminal 3** | One new option: a week of strikes on Yemen instead of one night. | Costs two blocks. |
+| **6 Terminal 3** | One new option: a week of strikes on Yemen instead of one night. | Ties up two blocks for two weeks. |
 
 ## 3. What each priority buys and costs
 

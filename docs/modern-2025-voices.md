@@ -21,6 +21,8 @@ Owner direction (25 Dec 2026): the arguments were strong but clinical. Each pers
 7. The fairness and content rules in the conversations document stand: roles not names, nothing after the scene's date, disputed facts not stated as settled, hearing moves no gauge.
 8. **The lives are invented.** They must not match the real history of anybody who has held the office.
 
+9. **Vary the form** (26 Dec 2026). Not everyone opens with a memory or ends on an image. Some answer in five words, some in percentages, some shout, some change the subject.
+
 ## 3. The cast's lives (built, then proposed)
 
 | Who | A life, in a line | The thing he can't answer |
@@ -45,7 +47,8 @@ Owner direction (25 Dec 2026): the arguments were strong but clinical. Each pers
 2. ~~The eleven crossings conversations rewritten in this form~~ (same arguments; record and law unchanged).
 3. ~~A voice from Gaza in Scene 1~~: a strawberry farmer in Beit Lahia, on the telephone, who thinks he's talking to a colonel.
 4. ~~Rooms and the moment before, for every scene to Scene 7~~.
-5. **Next:** meetings for the decisions that have none: Iran (3), the rescue (4), Thirty Days Later, the empty warehouses (4½), The Answer, the reservists, Sweida, the front you left, Yemen, Riyadh, the main effort.
+5. ~~Iran (3), the rescue (4) and Riyadh (7)~~: four meetings each, and a short sourced record.
+6. **Next:** the decisions that still have none: Thirty Days Later, the empty warehouses (4½), The Answer, the reservists, Sweida, the front you left, Yemen, the main effort.
 
 The register is adult. Nothing is written down for younger readers (owner, 26 Dec 2026).
 

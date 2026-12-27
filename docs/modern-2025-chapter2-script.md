@@ -1,6 +1,6 @@
 # *Conflict: 2025* — Chapter 2 script: "Day Sixty-one" (June–August 2025)
 
-Status: script agreed by the owner, 26 Dec 2026 · build under way
+Status: script agreed by the owner, 26 Dec 2026 · built, 27 Dec 2026
 Tone, content rules and the no-repetition rule are Chapter 1's. Meetings follow the voices document. Forces are busy, not spent.
 
 ## 1. What this chapter is about
@@ -264,7 +264,7 @@ He'll do it. It will take one night. There's a price, and he's cheerful about it
 
 If you told him "when you say stop, we stop", options 2 and 3 say so, in his own words.
 
-*Election path:* this is polling day. If there's a war on, eighty votes in the Knesset have put it off until 22 July.
+*Election path:* this is polling day. If there's a war on, eighty votes in the Knesset have put it off until 29 July.
 
 *Who to hear:* the pilot in the lead aircraft, over the radio, for ninety seconds; a man in Beersheba who'd just come up from the shelter to make coffee.
 
@@ -407,8 +407,8 @@ Checked by web search on 26 December 2026, mostly from press reports.
 
 ## 8. Build notes
 
-- **Built (part one, 1 to 16 June):** Scenes 1 (four versions), 2, 3 (with a campaign version), 4 and 4½, twenty meetings, interim front pages, and the carry-over from Chapter 1. The opening questions are three, not a fuller set.
-- **Changes from the script:** in Scene 1c, going to see her costs 1 political capital and ends in signing. In Scene 3, caretakers get a television debate and one question about war. The interim papers are dated 16 June and move to 9 August when the rest is written.
+- **Built in full, 27 December 2026:** every scene, 45 meetings, the front pages of 9 August, the Handover, and the carry-over from Chapter 1. The opening questions are three, not a fuller set.
+- **Changes from the script:** in Scene 1c, going to see her costs 1 political capital and ends in signing. In Scene 3, caretakers get a television debate and one question about war. Interceptors are told as a number of nights in Scene 5, not drawn as a row on screen. Scene 9 trades five living hostages and nine who aren't, so that the counts hold on every path. The New York paper is signed by the Arab League as a whole: sources differ on the number of separate signatories. In Scene 11, a player who hasn't given the President his word can put the question to Cairo, Riyadh and Washington together instead.
 
 - A small bridge turns a finished Chapter 1 into Chapter 2's starting state, so an existing Chapter 1 save keeps working. Chapter 1's structure is frozen until that's built.
 - The path test runs per starting situation, so it stays exhaustive.

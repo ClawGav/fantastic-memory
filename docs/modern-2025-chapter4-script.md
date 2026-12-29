@@ -1,6 +1,6 @@
 # *Conflict: 2025* — Chapter 4 script: "What It Was For" (January–October 2026)
 
-Status: text script for owner review · 27 Dec 2026 · nothing here is built yet
+Status: script agreed by the owner, 29 Dec 2026, with one change (decision 2: Iran's leader is part of the story) · nothing here is built yet
 This is the last chapter. It ends the game.
 
 ## 1. What this chapter is about
@@ -60,7 +60,7 @@ Everything that's still open. The main threads:
 2. **Say nothing,** and tell everybody in the government to say nothing. It's the hardest order you'll give all year. Somebody will break it on breakfast television.
 3. **Open a wire.** Pay, quietly, for the thing that puts telephones back on. It's an act, and one day it'll be found.
 
-*The toll's told as three numbers that disagree, with who says each.* **The game never says how it ends for the men at the top in Tehran, and nobody in the game discusses killing them.**
+*The toll's told as three numbers that disagree, with who says each.* What you say here comes back in Scene 2½: a people that's heard you by name every night for six weeks hears the next thing differently.
 
 *Who to hear:* **the exile**; **the niece**, if there's a line; **the desk head**, who was asked for a number and hasn't got one.
 
@@ -84,13 +84,57 @@ What this is depends on June:
 
 **Decision 2: are you in?** (once; war with Iran can't come up again after this)
 
-1. **In.** Three blocks. The north will join this time: it's owed Tehran one, and it was embarrassed in June.
-2. **"Not with us."** He goes, or he doesn't. The missiles come here either way, if he does.
+1. **In.** Three blocks. The north will join this time: it's owed Tehran one, and it was embarrassed in June. → *Scene 2½*
+2. **"Not with us."** He goes, or he doesn't. The missiles come here either way, if he does. → *If he goes, a short Scene 2½: he's read you the target list, and there's a name at the top. He wants to know if you mind.*
 3. **Talk him out of it.** Costs 3 political capital. You'd have to tell him the truth, which is that you did it, or didn't, and you still don't know. He's never been told that before. *(It may work. If he has your word from the mountain, it's likelier.)*
 
-*Told in counts, both sides, each morning, as in Chapter 2.* If war comes, the next scene opens in a shelter.
+*Told in counts, each morning, as in Chapter 2.* If war comes, the next scene opens in a shelter.
 
 *Who to hear:* **the pilot who signed**: his grandson's a captain now; **the Home Front commander**, who's got a card for it these days; **the Finn**, who hasn't been inside a hall since June, and has taken up fishing, and hates it.
+
+---
+
+### Scene 2½ — "The Third Column" *(if you're in, or if he's going without you)*
+*27 February 2026, 01:40. The room under the Kirya. Most of them have been sent out again.*
+
+> In June there were two sheets of paper. The Director of the Mossad had taken a column off the second one himself, before he showed it to you. "If you want it back," he'd said, "you'll want a different Director."
+>
+> He's got it in his inside pocket. It isn't really a column. It's one line.
+>
+> "Tomorrow at about nine he'll be above ground," he says. "In his own office, with a good many of the others. It's the first time in eight months. I didn't want to be the one who knew that. I've come to give it to you."
+
+He's never named. He's "the Leader", as they say it there, or "he". He's an old man, he's commanded the armed forces for thirty-six years, he's had tens of thousands of his own people shot since January, or thousands, depending on who's counting, and he's promised since before some of your pilots were born that your country will disappear.
+
+- **The Director of the Mossad:** "I said that I'd resign. I've thought about it for eight months. I kept thinking about the roofs. I won't resign. I won't tell you to do it, either."
+- **The head of the Iran desk:** "Know. There's a body of eighty-eight clerics that picks the next one. Think: they'd pick somebody harder, and younger, and with a reason. Four in ten that it cracks. Six in ten that it sets. I've got nothing to calibrate that on. Nobody's ever done it."
+- **The Chief of the General Staff:** "When you want it to stop, who do I want alive to pick up the telephone?"
+- **The Military Advocate General:** "He's the commander-in-chief, so there's a serious case that he's lawful. He's also a head of state who's never commanded a battery, and there's a serious case that he isn't. If it's the first shot of the war, then it's harder still. I can find you eminent people for every one of those. They're all writing at the same time."
+- **The exiled physicist** *(if you ring her)*: a very long silence. "Say it again," she says. "No. Don't say it. Wait. Let me sit on the floor."
+
+**Decision 2b: one line** (once, and it's the largest branch in the chapter)
+
+1. **Put him on it.** The first hour, before anything else.
+2. **Leave him off, and let him know that you did.** Through Muscat, tonight, in one sentence. He'll have to live with it, and so will the men who'd have replaced him.
+3. **Leave him off, and say nothing.** Fight the war against the machines. Somebody'll leak that you could have.
+4. **Leave that one to the President.** "He's yours." It'd be an American decision, in an American aeroplane. You'll have been in the room, though, and there's a secretary.
+
+**The tree.** It's told in counts and wires. There's no method, and no picture.
+
+| What happened | What follows |
+|---|---|
+| **It works, and it cracks** | For two nights there are people on the roofs again, singing. Two commands give two different orders. Somebody on the telephone says he speaks for the government, and so does somebody else. It might be the end of it. It's nobody you've heard of. |
+| **It works, and it sets** | In nine days there's a new one. He's younger, and he's lost his family in the same hour, and he's got nothing to say to anyone. The rest of the war's longer, it reaches the Gulf, and the price of oil's read out on the news before the dead are. |
+| **It works, and there's nobody to stop it** | The Chief of the General Staff's question. Everyone with a battery fights his own war till he runs out. It ends by itself, in May. |
+| **It misses** | He's on television by noon, with his arm in a sling, and forty years older or thirty years younger. The roofs go quiet. It's the worst of them. |
+| **You left him off, and told him** | A reply comes from Muscat, four words long. It holds the war to nine days. *(Rare. It needs somebody over there who can count.)* |
+| **You left him off, and said nothing** | The war's shorter and narrower than it might have been. In April somebody prints the time and the address. Half the country never forgives you. The other half doesn't, either, but more quietly. |
+| **The President did it** | He tells everyone that it was his idea. For a year, in Tehran, they say that it was yours. |
+
+**What weighs it** (never shown): whether you spoke to the roofs in Scene 1; whether you struck in June, and whom; whether Iran had decided; how the war began.
+
+**Where it goes:** Scene 3 (Hezbollah comes in far harder if he's dead), Scene 7 (Riyadh's relieved, and frightened, and says only one of them), Scene 9 (it's one of your lines, whichever you did), and the ending. If the player's story has a crack in it, the baker gets to Istanbul. If it's set, she doesn't.
+
+*Who to hear:* **the exile**; **the Finn**: "He once shook my hand. It was dry. I don't know why I'm telling you"; **the man in Haifa with the napkin**, if you went after the scientists in June; **the baker**, if there's a line: "Him? Good. *Good.* … And who's going to be on the door tomorrow?"
 
 ---
 
@@ -300,6 +344,7 @@ Named, not scored. The first whose conditions hold is yours. Each has a version 
 | **For Ever, Then** | The war never got an answer in its box. |
 | **The Man in the Lift** | You lost, and handed it over whole. He finds the note that you left in the drawer. |
 | **Nobody's Guest** | Washington has stopped ringing. |
+| **The Empty Chair** | Iran's leader is dead by your order, and what came after him is what your term will be remembered for: a door that opened, or a harder man in it. |
 
 **Fairness rules for the endings:**
 - No ending is reached by one choice.
@@ -309,7 +354,7 @@ Named, not scored. The first whose conditions hold is yours. Each has a version 
 
 ## 5. How the scenes run
 
-All eleven scenes play on nearly every path. Scene 7 has a long version and a short one. If you went early in Scene 5, Scene 8 comes before Scene 7, and the numbers in the headings change. Ten decisions, or nine.
+All the scenes play on nearly every path, with Scene 2½ on any path that has a war. Scene 7 has a long version and a short one. If you went early in Scene 5, Scene 8 comes before Scene 7, and the numbers in the headings change. Eleven decisions at most, or nine.
 
 ## 6. Hidden, and never shown
 
@@ -320,8 +365,12 @@ All eleven scenes play on nearly every path. Scene 7 has a long version and a sh
 
 ## 7. Decisions for the owner
 
+**All agreed, 29 December 2026, with 2 changed.**
+
 1. **This is the end.** Four chapters, March 2025 to October 2026, ending at the ballot box. *I recommend it.* It gives the whole thing one shape: a war, a word, an ending, a reckoning. New Prime Ministers and new Presidents then become reasons to play it all again.
-2. **The 2026 war with Iran** happened, and it began with the killing of Iran's supreme leader. *I recommend that the war stays possible and that the killing is left out entirely,* unmentioned by anyone, and named only in "What happened in reality". It's the rule we set in December, and it's a good one.
+2. **The 2026 war with Iran, and Iran's leader.** I'd proposed to leave the killing of the Supreme Leader out. **The owner said no (29 December 2026):** targeting an unnamed senior leader is fine, and it's a huge part of the decision tree. It's now Scene 2½.
+   - **The rules that stay:** he's never named or described so as to be anybody in particular; the outcome's a draw, not a script, and the real one is only one branch; strategic level, no method, no picture; two serious legal views, both heard.
+   - This replaces the earlier rule that no real leader's fate is ever part of the game, **for this one decision only**.
 3. **"Choose three" (Scene 9)** is a new kind of decision. *I recommend it.* It's the scene that makes the player read back his own game.
 4. **The endings aren't ranked on screen.** The first design ranked them from A to E. *I recommend dropping the letters.* A grade would tell the player what to think, and the game's spent four chapters not doing that.
 5. **The minister's collapse (Scene 8).** He's invented, and the leader of the Authority isn't touched. *I recommend it,* but it's close enough to a real subject that I'd like you to say so.
@@ -331,7 +380,7 @@ All eleven scenes play on nearly every path. Scene 7 has a long version and a sh
 
 Checked by web search on 27 December 2026, mostly from press reports and reference pages.
 
-- **Confirmed as real events of 2026:** mass protests in Iran in January and a crackdown, with tolls that disagree widely (3,117 according to state television; 3,400 to 3,900 verified by two rights groups by mid-January; far higher claims elsewhere); a US and Israeli attack on Iran from 28 February; a war with Hezbollah from 2 March; a US-brokered framework for southern Lebanon in June, which Hezbollah rejected; five countries pledging troops for Gaza, and none in place by late May; the High Court's deadline of 1 July for an inquiry; the Knesset dissolved on 17 July over the Haredi draft; the election on 27 October, in which neither bloc had 61.
+- **Confirmed as real events of 2026:** mass protests in Iran in January and a crackdown, with tolls that disagree widely (3,117 according to state television; 3,400 to 3,900 verified by two rights groups by mid-January; far higher claims elsewhere); a US and Israeli attack on Iran from 28 February, which killed its Supreme Leader on the first day; a successor chosen on 8 March; Iranian attacks on US bases, Israel and Gulf states, and the closing of the Strait of Hormuz; a temporary ceasefire memorandum in June, which lapsed in August; no change of regime. Lawyers disagree about whether he was a lawful target: Just Security thought it arguably lawful, Lawfare disagreed that his office alone made him one; a war with Hezbollah from 2 March; a US-brokered framework for southern Lebanon in June, which Hezbollah rejected; five countries pledging troops for Gaza, and none in place by late May; the High Court's deadline of 1 July for an inquiry; the Knesset dissolved on 17 July over the Haredi draft; the election on 27 October, in which neither bloc had 61.
 - **Not used:** who won, who governs now, and the real inquiry. They're too recent, and they belong to real people.
 - **All of 2026 is optional in the game.** "What happened in reality" at the end is where the real year is told, with sources.
 - **Not yet checked:** the Persian broadcasts, the details of the unpaid police, and the price of eggs. I'll source or cut each before building.

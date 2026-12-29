@@ -1,6 +1,6 @@
 # *Conflict: 2025* — Chapter 3 script: "The Last Room" (August–December 2025)
 
-Status: text script for owner review · 27 Dec 2026 · nothing here is built yet
+Status: script agreed by the owner, 29 Dec 2026 (one change: decision 5, below) · build under way
 Tone, content rules, meetings and the no-repetition rule are those of Chapters 1 and 2. Chapter 4 is the last.
 
 ## 1. What this chapter is about
@@ -150,7 +150,8 @@ This is the only scene in the game with no bad news in the first page. Every nam
 - **The man who hums** gets off the helicopter, and somebody in the crowd starts the yoghurt advert, and then four thousand people are humming it.
 - **"Five", the one who only had footsteps.** He walks three, four, five, and stops, and there isn't a wall.
 - **The kindergarten teacher** has made a sign with a name on it. She holds it up in the arrivals hall, so that somebody will have called out a real one.
-- **Outside the prison at Ofer** there's another crowd, and there are other mothers. The game looks at them for as long as it looks at yours.
+- **The price, on the same morning.** Buses leave the prison at Ofer. On some of them are men convicted of killing civilians, and several aren't sorry; there'll be sweets for them tonight. On others are people who were picked up in Gaza during the war and never charged with anything. The game says which is which, in one wire. Then it goes to **the woman who was nine**. She's in her car, on the hard shoulder, looking for one window. She's rung to say congratulations. She means it.
+- **It isn't a mirror.** The people coming home were taken from their beds and from a dance. The men on that first bus were tried. The scene never sets one family beside the other.
 
 > The President's landing at nine. He'd like you beside him at the Knesset. He'd like you beside him at the summit in the afternoon, with twenty flags. The square has seen your motorcade on a map, and begun, not unkindly, to boo.
 
@@ -337,11 +338,15 @@ It's a long chapter. If it drags in play, Scene 6 and Scene 8 become one night.
 
 ## 6. Decisions for the owner
 
-1. **The villa in Doha (Scene 2).** *I recommend yes,* as one decision, with no method, and with the Director of the Mossad refusing. The mediator the player knows makes the cost human. It's the second targeting decision in the game, and I'd make it **the last**: Chapter 4 has none.
+**1 to 4 agreed, 5 changed, 29 December 2026.**
+
+1. **The villa in Doha (Scene 2).** *I recommend yes,* as one decision, with no method, and with the Director of the Mossad refusing. The mediator the player knows makes the cost human. It's the second targeting decision in the game. The third is in Chapter 4, Scene 2.
 2. **Page forty (Scene 10): giving the Prime Minister a past.** *I recommend yes.* It's the most personal question in the game, and it's asked once. He was "in senior office", and nothing more exact than that. It fits your idea of later choosing the Prime Minister's background: each background would have its own answer to the judge.
 3. **The option to lie** (Scene 10, option 4). *I recommend keeping it.* The game doesn't scold. It remembers.
 4. **The last hostage (Scene 11).** The real one was found on 26 January 2026. *I recommend an invented young man,* a December date, and the question asked with his mother present. If it feels too close, Scene 11 can turn on the crossing alone, but it'd be a much smaller scene.
-5. **The crowds outside Ofer in Scene 5** get the same length and the same tenderness as the square. *I recommend it.* It's the game's whole argument in one page.
+5. **The released prisoners in Scene 5.** I'd proposed the same length and tenderness as the square. **The owner said no (29 December 2026), and he's right:** people who were kidnapped and people who murdered civilians aren't two of a kind, and laying the scene out as a pair would have said that they were.
+   - **The rule from now on, for the whole game:** no moral equivalence between hostages and convicted killers, or between their families. The release is a price, and it's told through the people who pay it: the bereaved.
+   - **What it doesn't change:** Palestinians who've done nothing (the farmer, the doctor, the engineer, the headmistress) are people in their own right, as they've always been. Detainees who were never charged aren't called killers.
 
 ## 7. Facts behind it
 

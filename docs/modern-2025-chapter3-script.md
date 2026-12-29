@@ -1,6 +1,6 @@
 # *Conflict: 2025* — Chapter 3 script: "The Last Room" (August–December 2025)
 
-Status: script agreed by the owner, 29 Dec 2026 (one change: decision 5, below) · build under way
+Status: script agreed by the owner, 29 Dec 2026 (one change: decision 5, below) · built, 29 Dec 2026
 Tone, content rules, meetings and the no-repetition rule are those of Chapters 1 and 2. Chapter 4 is the last.
 
 ## 1. What this chapter is about
@@ -362,3 +362,9 @@ Checked by web search on 27 December 2026, mostly from press reports and UN page
 - Same engine and carry-over as Chapter 2. A quick start of three or four questions.
 - One new thing for the engine: **Scene 5 has no "Hear them out"** and tells who comes home from the counts and flags. It needs its own test, so that nobody dead walks off the helicopter.
 - About 26 new meetings.
+
+## Build notes (29 Dec 2026)
+
+- 17 scenes, 31 meetings, 3 to 11 decisions on a path. The Monday has nobody to hear, and the gate has only his mother: both on purpose.
+- 1,500 random playthroughs carried from Chapters 1 and 2: the plan is signed in 68%, refused in 21% and dies in Doha in 10%; the villa is struck in 32%; an election is lost in 5%. Every option can be reached and paid for by somebody (the scarcest is the dig at the gate, affordable in 55%).
+- About one summer in five ends in losing office. That story stops there and isn't offered Chapter 3.
